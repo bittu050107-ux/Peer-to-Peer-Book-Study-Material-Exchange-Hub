@@ -1,0 +1,95 @@
+.how-section {
+  padding: 75px 7%;
+  background: #f8f6ff;
+}
+
+.how-section .section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.how-section .section-heading span {
+  color: #7952d5;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.how-section .section-heading h2 {
+  color: #28213d;
+  font-size: 34px;
+  margin: 12px 0;
+}
+
+.how-section .section-heading p {
+  color: #777184;
+  font-size: 15px;
+}
+
+.how-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.how-card {
+  position: relative;
+  background: white;
+  padding: 35px 25px;
+  text-align: center;
+  border-radius: 18px;
+  border: 1px solid #eee8ff;
+  transition: 0.3s ease;
+}
+
+.how-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 30px rgba(85, 55, 150, 0.1);
+}
+
+.how-number {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  color: #e8dfff;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.how-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #7952d5;
+  background: #f0eaff;
+  border-radius: 18px;
+}
+
+.how-card h3 {
+  color: #302744;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.how-card p {
+  color: #777184;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .how-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .how-section {
+    padding: 55px 6%;
+  }
+
+  .how-section .section-heading h2 {
+    font-size: 28px;
+  }
+}
